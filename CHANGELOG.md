@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.2.1] - 2027-01-01
+
+### Changed
+
+- `action.yml` pins `actions/setup-python` to the full commit SHA of v7.1.0, so the code that runs in your job changes only when a release of this action changes it.
+
+### Fixed
+
+- A token with a line break inside it is rejected up front with a message that does not contain it. Before, the failed request's error printed the token in the log.
+
 ## [1.2.0] - 2026-11-14
 
 ### Added

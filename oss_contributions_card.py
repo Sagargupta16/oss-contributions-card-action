@@ -199,6 +199,9 @@ def load_config(env: Mapping[str, str]) -> Config:
         raise ConfigError(
             "no token: set the token input, or GITHUB_TOKEN when running by hand"
         )
+    # http.client quotes the whole header in its error, which would print the token
+    if "\r" in token or "\n" in token:
+        raise ConfigError("the token must be a single line")
     style = (env.get("OSS_STYLE") or "classic").strip().lower()
     if style not in STYLES:
         raise ConfigError(f"style must be classic or flat, got {style!r}")
