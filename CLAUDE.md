@@ -4,8 +4,6 @@
 
 Public composite GitHub Action that renders animated SVG cards of a user's pull requests to other people's repositories. Consumers run `Sagargupta16/oss-contributions-card-action@v1`.
 
-`main` is at 1.2.0 (the `style: flat` input), but the latest release and the `v1` tag are still 1.1.0 (checked 2026-12-29), so `@v1` has no `style` input yet, whatever the README says.
-
 ## Run and check
 
 ```
